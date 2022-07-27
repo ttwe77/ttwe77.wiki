@@ -7,6 +7,3 @@
 > You should have received a copy of the GNU General Public License along with this program. If not, see <https://www.gnu.org/licenses/>.
 
 Welcome to the ttwe77 开放文档 wiki!
-```
-awa
-```
