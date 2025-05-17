@@ -1,8 +1,6 @@
 > ![知识共享许可协议](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png)  
 > 本作品采用[知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议](http://creativecommons.org/licenses/by-nc-sa/4.0/)进行许可。  
-> Copyright (C) 2022-2023 ttwe77  
-
->  :exclamation: 注意！ttwe77已发布新版TAB功能，新版可能与此文档不同。
+> Copyright (C) 2022-2025 ttwe77  
 
 # TAB  
 
