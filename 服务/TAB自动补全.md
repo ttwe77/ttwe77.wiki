@@ -1,6 +1,6 @@
 > ![知识共享许可协议](https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png)  
 > 本作品采用[知识共享署名-非商业性使用-相同方式共享 4.0 国际许可协议](http://creativecommons.org/licenses/by-nc-sa/4.0/)进行许可。  
-> Copyright (C) 2022-2025 ttwe77  
+> Copyright (C) 2022-2026 ttwe77  
 
 # TAB  
 
@@ -24,7 +24,7 @@ TAB是一种便捷操作，TAB功能是为了减少聊天压力而设计的。
 
 使用TAB功能有2种方法。一种是直接在聊天栏中发送「TAB」，第二种是在聊天内容中包含「TAB」  
 
-## 直接发送「TAB」
+## 直接发送「TAB」或「开始」
 
 在一些情况下，如果你实在想不出怎么回答或开头可以直接使用「TAB」，直接在聊天栏中发送即可  
  **举个例子：**   
